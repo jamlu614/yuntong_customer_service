@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+package security;
+
+message TemperatureInfo{
+    repeated int32 temp_val = 1;
+    repeated string temp_label = 2;
+}

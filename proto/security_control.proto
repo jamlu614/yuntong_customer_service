@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package security;
+
+message AppSecurityCfg
+{
+    int32 arrival_dest = 1;//选择到达地点：1、2、3
+    int32 moving_light = 2;//行进中使用警告灯：1 是 0 否
+    int32 arrival_light = 3;//到达后使用警告灯：1 是 0 否
+    int32 moving_voice = 4;//行进中使用语音：1、2、3
+    int32 arrival_voice = 5;//到达后使用语音：1、2、3
+    int32 moving_led = 6;//行进中使用电子屏显示：1、2、3
+    int32 arrival_led = 7;//到达后使用电子屏显示：1、2、3
+    int32 arrival_shield = 8;//到达后打开防爆盾：1 是 0 否
+    int32 arrival_water = 9;//到达后喷出辣椒水：1 是 0 否
+    int32 arrival_response = 10;//巡逻中是否响应：1 是 0 否
+}

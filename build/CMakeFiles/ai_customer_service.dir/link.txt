@@ -1,0 +1,1 @@
+/usr/bin/c++  -g  -Wl,--disable-new-dtags,-rpath=$ORIGIN/lib CMakeFiles/ai_customer_service.dir/main.cpp.o  -o ai_customer_service  -lmosquitto -lcurl proto/libsecurity_proto.a -lssl -lcrypto -lpthread -luuid -linih -lprotobuf 

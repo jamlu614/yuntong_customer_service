@@ -1,0 +1,6 @@
+/user_space/rtcpush/yuntong_customer_service/build/CMakeFiles/rebuild_cache.dir
+/user_space/rtcpush/yuntong_customer_service/build/CMakeFiles/edit_cache.dir
+/user_space/rtcpush/yuntong_customer_service/build/CMakeFiles/ai_customer_service.dir
+/user_space/rtcpush/yuntong_customer_service/build/proto/CMakeFiles/rebuild_cache.dir
+/user_space/rtcpush/yuntong_customer_service/build/proto/CMakeFiles/edit_cache.dir
+/user_space/rtcpush/yuntong_customer_service/build/proto/CMakeFiles/security_proto.dir

@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package device;
+
+message AppMonitor
+{
+    //驱动器监控 序号0 ~ 9
+    //                ‘PREOP’显示黄色，表示待上使能
+    //                ‘OP’显示绿色，表示已上使能
+    //                ’INIT‘或者‘？？？’显示红色，表示
+    repeated string driver = 1;
+    //自研驱动器报警 序号0 ~ 9
+    //          ‘0X0’显示绿色
+    //         非‘0X0’显示红色
+    repeated string motor_name = 2;
+    repeated string motor = 3;
+    //服务程序监控 进程0 ~ 7
+    //头显程序0
+    //视频流程序1
+    //视频流服务器2
+    //轮足程序3
+    //上使能4
+    //机械臂+云台程序5
+    //灯带程序6
+    //声源定位程序7
+    //                 ‘在线’显示绿色，表示程序存在 - 1
+    //                 ‘不在线’显示红色，表示程序   - 2
+    repeated int32 proc = 4;
+    //机械臂监控 关节1 ~ 7
+    //       ‘正常’显示绿色
+    //         ‘限位’和‘4轴向后’显示红色
+    repeated string leftarm = 5;
+    repeated string rightarm = 6;
+    //其他监控
+    //IMU报错0
+    //usb接口松动1
+    //          ‘正常’显示绿色 - 1
+    //         ‘异常’显示红色  - 2
+    repeated string device = 7;
+}

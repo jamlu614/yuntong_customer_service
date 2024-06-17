@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package arm;
+
+//异常信息
+message AppError
+{
+    repeated int32 error_code = 1;//错误码
+    repeated string error_msg = 2;//错误信息
+    bool clear_error = 3;//清除错误
+}

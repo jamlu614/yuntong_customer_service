@@ -1,0 +1,8 @@
+# Hashes of file build rules.
+5c9939bb0630976f8cc5946971ac3bb5 proto/Appdevice.pb.h
+408e3dfd5a1bfe63434a5027c54589c3 proto/Apperror.pb.h
+e388def40f641b92d673dbaa78e8c89b proto/Apphand.pb.h
+30c2d751b2f774e765be28e81859c786 proto/Appmonitor.pb.h
+f354727a2b6a9640a948852de6d103d0 proto/app_audio_play.pb.h
+f9396452635936b770d86d7dee2734d8 proto/security_control.pb.h
+2172cdaea0ba4eed85e6008f86e0b7fb proto/temperature.pb.h

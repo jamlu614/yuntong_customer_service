@@ -1,0 +1,46 @@
+syntax = "proto3";
+
+package device;
+
+message AppDevice
+{
+    int32 flashing = 1;//闪灯鸣笛：1 是 2 否
+    int32 alarm = 2;//警报开关：1 是 2 否
+    int32 lock = 3;//解锁：1 是 2 否
+    int32 speed_mode = 4;//速度模式：1 运动模式 2 低速模式
+    int32 front_light_mode = 5;//灯光设置，前照明灯：1 常亮 2 自动感应 3 关闭
+    int32 ambient_light_mode = 6;//灯光设置，前氛围灯：1 常亮 2 自动感应 3 关闭
+    int32 folding_mode = 7;//一键折叠：1 折叠模式 2 行驶模式
+    int32 remianing_power = 8;//剩余电量：%
+    int32 remianing_mileage = 9;//剩余里程：Km
+    int32 gps_signal = 10;//GPS信号：%
+    int32 g4_signal = 11;//4G信号：%
+    int32 bt_signal = 12;//蓝牙信号：%
+    float current_mileage = 13;//当前里程：Km
+    float current_speed = 14;//当前速度：Km/h
+    float control_x = 15;//控制轮腿 x 坐标：0 ~ 1.0
+    float control_y = 16;//控制轮腿 y 坐标：0 ~ 1.0
+    int32 control_enable = 17;//开关：1，打开，2，关闭
+    bool clear_speaker= 18;//清除播音
+    bool button_a= 19;//按键RT+A
+    bool button_b= 20;//按键B
+    bool button_x= 21;//按键X
+    bool button_rty= 22;//按键RT+Y
+    bool button_yb= 23;//按键Y+B
+    bool button_ab= 24;//按键A+B
+    int32 total_voltage =25;//总电压 mv
+    int32 temperature = 26;//温度°C
+    bool button_lbrb= 27;//按键LB+RB
+    bool button_rta= 28;//按键RT+A
+    int32 holder_x1 = 29;//控制云台 x+
+    int32 holder_x2 = 30;//控制云台 x-
+    int32 holder_y1 = 31;//控制云台 y+
+    int32 holder_y2 = 32;//控制云台 y-
+    int32 holder_x = 33;//云台 x
+    int32 holder_y = 34;//云台 y
+    int32 robot_status = 35;//机器状态，1开机 - 2抱闸上电 - 3上使能 - 4启动任务 - 5下使能 - 6关机
+    int32 robot_cpu = 36;//CPU占用率（%），<60%显示绿色[60%-80%]显示黄色>80%显示红色
+    int32 robot_memory = 37;//内存占用率（%）
+    int32 robot_disk = 38;//磁盘空间占用率（%）
+    int32 finger_angle = 39;//指心角度（°），x10°，角度颜色说明：【1-5°】显示绿色，其他都显示黄色
+}

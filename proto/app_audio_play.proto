@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package security;
+
+message AudioPlayControl{
+    int32 key_val = 1;
+    int32 pos_val = 2;
+    int32 alsa_speech = 3;
+}
+
+
+message AudioPlayReport{
+    repeated string audio_content = 1;
+}
+
